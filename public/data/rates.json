@@ -1,0 +1,17 @@
+{
+  "economy": {
+    "transportPerKm": 15,
+    "stayPerNight": 2500,
+    "foodPerDay": 1500
+  },
+  "midRange": {
+    "transportPerKm": 35,
+    "stayPerNight": 8000,
+    "foodPerDay": 4000
+  },
+  "luxury": {
+    "transportPerKm": 90,
+    "stayPerNight": 25000,
+    "foodPerDay": 10000
+  }
+}

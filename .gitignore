@@ -1,0 +1,7 @@
+node_modules
+dist
+.agents
+.taste-skill
+.env
+.env.local
+.DS_Store

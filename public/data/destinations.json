@@ -1,0 +1,146 @@
+[
+  {
+    "id": "hunza-valley",
+    "name": "Hunza Valley",
+    "region": "Gilgit-Baltistan",
+    "description": "A dramatic high-altitude valley along the Karakoram Highway framed by Rakaposhi and Ultar Sar, famed for apricot blossoms, Baltit Fort, and Attabad Lake.",
+    "image": "/images/hunza.jpg",
+    "wikiTitle": "Hunza_Valley",
+    "coordinates": { "lat": 36.3167, "lng": 74.65 },
+    "bestSeason": "April-October",
+    "tags": ["mountains", "culture", "heritage"]
+  },
+  {
+    "id": "skardu",
+    "name": "Skardu",
+    "region": "Gilgit-Baltistan",
+    "description": "Gateway to K2 and the Baltoro Glacier, offering turquoise alpine lakes like Shangrila and Sheosar, cold deserts, and centuries-old Balti forts.",
+    "image": "/images/skardu.jpg",
+    "wikiTitle": "Skardu",
+    "coordinates": { "lat": 35.2971, "lng": 75.6333 },
+    "bestSeason": "May-October",
+    "tags": ["mountains", "lakes", "adventure"]
+  },
+  {
+    "id": "swat-valley",
+    "name": "Swat Valley",
+    "region": "Khyber Pakhtunkhwa",
+    "description": "Known as the Switzerland of the East for its emerald river gorges, cedar forests in Malam Jabba and Kalam, and Gandhara Buddhist archaeological sites.",
+    "image": "/images/swat.jpg",
+    "wikiTitle": "Swat_District",
+    "photoWikiTitle": "Malam_Jabba",
+    "coordinates": { "lat": 35.2227, "lng": 72.4258 },
+    "bestSeason": "April-September",
+    "tags": ["mountains", "valleys", "heritage"]
+  },
+  {
+    "id": "kumrat-valley",
+    "name": "Kumrat Valley",
+    "region": "Khyber Pakhtunkhwa",
+    "description": "An unspoiled pine-forested sanctuary in Upper Dir along the Panjkora River, celebrated for towering deodar groves, Kala Chashma springs, and Jahaz Banda meadows.",
+    "image": "/images/kumrat.jpg",
+    "wikiTitle": "Kumrat_Valley",
+    "coordinates": { "lat": 35.5608, "lng": 72.1986 },
+    "bestSeason": "May-September",
+    "tags": ["valleys", "mountains", "adventure"]
+  },
+  {
+    "id": "lahore",
+    "name": "Lahore",
+    "region": "Punjab",
+    "description": "Pakistan's cultural capital along the Ravi River, celebrated for Mughal masterpieces like Badshahi Mosque and Lahore Fort, bustling bazaars, and street food.",
+    "image": "/images/lahore.jpg",
+    "wikiTitle": "Lahore",
+    "coordinates": { "lat": 31.5204, "lng": 74.3587 },
+    "bestSeason": "October-March",
+    "tags": ["culture", "heritage", "food"]
+  },
+  {
+    "id": "gwadar",
+    "name": "Gwadar",
+    "region": "Balochistan",
+    "description": "A crescent-shaped Arabian Sea port peninsula reached via the scenic Makran Coastal Highway, known for Hammerhead cliffs, golden beaches, and coastal sunsets.",
+    "image": "/images/gwadar.jpg",
+    "wikiTitle": "Gwadar",
+    "coordinates": { "lat": 25.1216, "lng": 62.3254 },
+    "bestSeason": "November-March",
+    "tags": ["coast", "scenic", "road-trip"]
+  },
+  {
+    "id": "murree",
+    "name": "Murree",
+    "region": "Punjab",
+    "description": "A classic pine-forested hill station perched along the Pir Panjal foothills just north of Islamabad, offering misty ridge walks, Patriata chairlifts, and cool summers.",
+    "image": "/images/murree.jpg",
+    "wikiTitle": "Murree",
+    "coordinates": { "lat": 33.907, "lng": 73.3943 },
+    "bestSeason": "March-October",
+    "tags": ["hills", "family", "weekend"]
+  },
+  {
+    "id": "naran-kaghan",
+    "name": "Naran Kaghan",
+    "region": "Khyber Pakhtunkhwa",
+    "description": "An alpine corridor carved by the Kunhar River, famous for Lake Saif-ul-Malook, Lulusar Lake, and the high mountain crossing at Babusar Top.",
+    "image": "/images/naran-kaghan.jpg",
+    "wikiTitle": "Kaghan_Valley",
+    "coordinates": { "lat": 34.9093, "lng": 73.6507 },
+    "bestSeason": "June-September",
+    "tags": ["mountains", "lakes", "adventure"]
+  },
+  {
+    "id": "islamabad",
+    "name": "Islamabad",
+    "region": "Islamabad Capital Territory",
+    "description": "A planned green capital nestled against the Margalla Hills, featuring Faisal Mosque, Rawal Lake, Daman-e-Koh viewpoints, and leafy hiking trails.",
+    "image": "/images/islamabad.jpg",
+    "wikiTitle": "Islamabad",
+    "coordinates": { "lat": 33.6844, "lng": 73.0479 },
+    "bestSeason": "October-April",
+    "tags": ["city", "hills", "family"]
+  },
+  {
+    "id": "karachi",
+    "name": "Karachi",
+    "region": "Sindh",
+    "description": "Pakistan's vibrant coastal metropolis on the Arabian Sea, blending Clifton and French Beach shores, colonial sandstone landmarks, and endless coastal cuisine.",
+    "image": "/images/karachi.jpg",
+    "wikiTitle": "Karachi",
+    "coordinates": { "lat": 24.8607, "lng": 67.0011 },
+    "bestSeason": "November-February",
+    "tags": ["coast", "city", "food"]
+  },
+  {
+    "id": "fairy-meadows",
+    "name": "Fairy Meadows",
+    "region": "Gilgit-Baltistan",
+    "description": "An iconic high-altitude pasture directly facing the towering Raikot face of Nanga Parbat, reached by jeep track from Raikot Bridge and a scenic forest trek.",
+    "image": "/images/fairy-meadows.jpg",
+    "wikiTitle": "Fairy_Meadows",
+    "coordinates": { "lat": 35.3879, "lng": 74.5784 },
+    "bestSeason": "May-September",
+    "tags": ["mountains", "adventure", "trekking"]
+  },
+  {
+    "id": "neelum-valley",
+    "name": "Neelum Valley",
+    "region": "Azad Kashmir",
+    "description": "A lush bow-shaped Himalayan valley following the turquoise Neelum River past Keran, Sharda, and the meadowlands of Arang Kel.",
+    "image": "/images/neelum.jpg",
+    "wikiTitle": "Neelum_District",
+    "coordinates": { "lat": 34.5892, "lng": 73.9089 },
+    "bestSeason": "April-October",
+    "tags": ["valleys", "mountains", "scenic"]
+  },
+  {
+    "id": "chitral-kalash",
+    "name": "Chitral & Kalash",
+    "region": "Khyber Pakhtunkhwa",
+    "description": "A remote Hindu Kush frontier crowned by Tirich Mir, home to Chitral Fort, Shandur Pass, and the living cultural valleys of Bumburet and Rumbur.",
+    "image": "/images/chitral.jpg",
+    "wikiTitle": "Chitral",
+    "coordinates": { "lat": 35.8518, "lng": 71.7864 },
+    "bestSeason": "May-October",
+    "tags": ["culture", "mountains", "heritage"]
+  }
+]
